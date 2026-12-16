@@ -86,72 +86,72 @@ window.NEWS_DATA = {
     {
       "source": "CNN Indonesia",
       "category": "Ekonomi & Bisnis",
-      "title": "Masih Dikaji, BEI Bantah ARB Simetris Berlaku Januari 2027",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261216104240-92-1439449/masih-dikaji-bei-bantah-arb-simetris-berlaku-januari-2027",
-      "published": "Wed, 16 Dec 2026 11:32:07 +0700"
+      "title": "Jasa Marga Imbau Isi Ulang Baterai Mobil Listrik Cukup 20 Menit di Tol",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261216151418-92-1439588/jasa-marga-imbau-isi-ulang-baterai-mobil-listrik-cukup-20-menit-di-tol",
+      "published": "Wed, 16 Dec 2026 22:01:19 +0700"
     },
     {
       "source": "CNN Indonesia",
       "category": "Ekonomi & Bisnis",
-      "title": "Isi Bensin Pakai Allo Paylater Sebelum Pergi Liburan, Ada Diskon 5%",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261216110612-625-1439455/isi-bensin-pakai-allo-paylater-sebelum-pergi-liburan-ada-diskon-5",
-      "published": "Wed, 16 Dec 2026 11:31:56 +0700"
+      "title": "Senator Menyapa: Membangun RI dari Akar, Daerah Kunci Kemakmuran",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261216173332-532-1439649/senator-menyapa-membangun-ri-dari-akar-daerah-kunci-kemakmuran",
+      "published": "Wed, 16 Dec 2026 21:55:52 +0700"
     },
     {
       "source": "CNN Indonesia",
       "category": "Ekonomi & Bisnis",
-      "title": "Suahasil Wanti-wanti Gejolak Harga Minyak Dunia Bakal Tekan APBN",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261215133654-532-1439060/suahasil-wanti-wanti-gejolak-harga-minyak-dunia-bakal-tekan-apbn",
-      "published": "Wed, 16 Dec 2026 11:17:49 +0700"
+      "title": "Transaksi QRIS RI Melesat 69,73 Persen, Pengguna Tembus 73 Juta",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261216183407-78-1439691/transaksi-qris-ri-melesat-6973-persen-pengguna-tembus-73-juta",
+      "published": "Wed, 16 Dec 2026 21:01:03 +0700"
     },
     {
       "source": "CNN Indonesia",
       "category": "Ekonomi & Bisnis",
-      "title": "Wamentan Beber Biang Kerok RI Sulit Capai Swasembada Kedelai",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261215145629-92-1439108/wamentan-beber-biang-kerok-ri-sulit-capai-swasembada-kedelai",
-      "published": "Wed, 16 Dec 2026 11:02:26 +0700"
+      "title": "Kementerian ESDM Bangun Jargas untuk 959 Ribu Rumah Tangga di Jawa",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261216203635-90-1439748/kementerian-esdm-bangun-jargas-untuk-959-ribu-rumah-tangga-di-jawa",
+      "published": "Wed, 16 Dec 2026 20:59:36 +0700"
     },
     {
       "source": "CNN Indonesia",
       "category": "Ekonomi & Bisnis",
-      "title": "Harga Minyak Dunia Naik Tipis ke US$83,58 per Barel Rabu Pagi",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261216102912-85-1439440/harga-minyak-dunia-naik-tipis-ke-us-8358-per-barel-rabu-pagi",
-      "published": "Wed, 16 Dec 2026 10:42:31 +0700"
+      "title": "TPK New Makassar Siapkan Operasional Penuh di Terminal 2 Mulai 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261216203432-625-1439747/tpk-new-makassar-siapkan-operasional-penuh-di-terminal-2-mulai-2027",
+      "published": "Wed, 16 Dec 2026 20:56:10 +0700"
     },
     {
       "source": "CNBC Indonesia",
       "category": "Market & Investing",
-      "title": "Anak Usaha Total Bangun Persada (TOTL) Dibubarkan, Ini Alasannya",
-      "url": "https://www.cnbcindonesia.com/market/20261216112244-17-794665/anak-usaha-total-bangun-persada--totl--dibubarkan-ini-alasannya",
-      "published": "Wed, 16 Dec 2026 11:26:13 +0700"
+      "title": "Gubernur BI Buka Suara Soal Rapat Bareng Menkeu dan Dasco Jelang RDG",
+      "url": "https://www.cnbcindonesia.com/market/20261216174116-17-794867/gubernur-bi-buka-suara-soal-rapat-bareng-menkeu-dasco-jelang-rdg",
+      "published": "Wed, 16 Dec 2026 21:20:17 +0700"
     },
     {
       "source": "CNBC Indonesia",
       "category": "Market & Investing",
-      "title": "Isu Nestle dan Karhutla Seret Entitas Usaha, Austindo (ANJT) Buka Suara",
-      "url": "https://www.cnbcindonesia.com/market/20261216105428-17-794655/isu-nestle-karhutla-seret-entitas-usaha-austindo--anjt--buka-suara",
-      "published": "Wed, 16 Dec 2026 11:02:06 +0700"
+      "title": "Ada Jurus Baru BI Jaga Rupiah, Investor Kakap Pede Transaksi di RI",
+      "url": "https://www.cnbcindonesia.com/market/20261216170606-17-794862/ada-jurus-baru-bi-jaga-rupiah-investor-kakap-pede-transaksi-di-ri",
+      "published": "Wed, 16 Dec 2026 20:50:00 +0700"
     },
     {
       "source": "CNBC Indonesia",
       "category": "Market & Investing",
-      "title": "Masih Dikaji, BEI Bantah Berlakukan ARA dan ARB Simetris Mulai 2027",
-      "url": "https://www.cnbcindonesia.com/market/20261216101912-17-794646/masih-dikaji-bei-bantah-berlakukan-ara-arb-simetris-mulai-2027",
-      "published": "Wed, 16 Dec 2026 10:23:30 +0700"
+      "title": "Harga Saham Turun Tajam, BEI Pertenyakan Komitmen Pengendali PADA",
+      "url": "https://www.cnbcindonesia.com/market/20261216171256-17-794864/harga-saham-turun-tajam-bei-pertenyakan-komitmen-pengendali-pada",
+      "published": "Wed, 16 Dec 2026 20:22:02 +0700"
     },
     {
       "source": "CNBC Indonesia",
       "category": "Market & Investing",
-      "title": "Cuan Ilegal dari Saham 3 Emiten, OJK Paksa Kembalikan Dana Rp1,16 M",
-      "url": "https://www.cnbcindonesia.com/market/20261216095046-17-794629/cuan-ilegal-dari-saham-3-emiten-ojk-paksa-kembalikan-dana-rp116-m",
-      "published": "Wed, 16 Dec 2026 09:58:26 +0700"
+      "title": "BI Siapkan Paket Tukar Uang Natur 2026/2027 Hingga Rp7,5 Juta!",
+      "url": "https://www.cnbcindonesia.com/market/20261216163728-17-794850/bi-siapkan-paket-tukar-uang-natur-2026-2027-hingga-rp75-juta",
+      "published": "Wed, 16 Dec 2026 19:30:00 +0700"
     },
     {
       "source": "CNBC Indonesia",
       "category": "Market & Investing",
-      "title": "Ritel Lagi Survival Mode: Khawatir Pemeriksaan Pajak Tambah Beban",
-      "url": "https://www.cnbcindonesia.com/market/20261216091248-17-794616/ritel-lagi-survival-mode-khawatir-pemeriksaan-pajak-tambah-beban",
-      "published": "Wed, 16 Dec 2026 09:40:00 +0700"
+      "title": "Gubernur BI Pamer Kartu Kredit Indonesia Bakal Makin Agresif di 2027",
+      "url": "https://www.cnbcindonesia.com/market/20261216184705-18-794891/gubernur-bi-pamer-kartu-kredit-indonesia-bakal-makin-agresif-di-2027",
+      "published": "Wed, 16 Dec 2026 19:09:00 +0700"
     },
     {
       "source": "Tempo Bisnis",
